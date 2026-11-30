@@ -1851,6 +1851,10 @@
   "date": "2026-10-12",
   "title": "AI models may be capable of self-replicating without access to a datacenter"
  },
+ "https://www.anthropic.com/research/server-firmware-vulnerability": {
+  "date": "2026-11-30",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware"
+ },
  "https://www.anthropic.com/research/shade-arena-sabotage-monitoring": {
   "date": "2025-06-16",
   "title": "SHADE-Arena: Evaluating sabotage in LLM agents"
