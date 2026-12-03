@@ -755,6 +755,10 @@
   "date": "2024-05-29",
   "title": "Jay Kreps appointed to Anthropic's board"
  },
+ "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+  "date": "2026-12-02",
+  "title": "Joint statement on transition to post-quantum cryptography"
+ },
  "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea": {
   "date": "2026-05-26",
   "title": "KiYoung Choi named Representative Director of Korea"
@@ -1559,6 +1563,10 @@
   "date": "2024-10-16",
   "title": "Dictionary learning features as classifiers"
  },
+ "https://www.anthropic.com/research/finding-logic-bugs": {
+  "date": "2026-12-02",
+  "title": "Finding logic bugs without general-purpose bug oracles"
+ },
  "https://www.anthropic.com/research/forecasting-rare-behaviors": {
   "date": "2025-02-25",
   "title": "Forecasting rare language model behaviors"
@@ -1958,6 +1966,10 @@
  "https://www.anthropic.com/research/vibe-physics": {
   "date": "2026-03-23",
   "title": "Vibe physics: The AI grad student"
+ },
+ "https://www.anthropic.com/research/wellbeing-ai-use": {
+  "date": "2026-12-02",
+  "title": "Wellbeing and AI use: a study of 2,000 Claude users"
  },
  "https://www.anthropic.com/research/what-work-can-robots-do": {
   "date": "2026-09-30",
