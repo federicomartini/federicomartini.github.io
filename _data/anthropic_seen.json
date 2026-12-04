@@ -1115,6 +1115,10 @@
   "date": "2023-05-16",
   "title": "Zoom partnership and investment in Anthropic"
  },
+ "https://www.anthropic.com/research/2026-midterms": {
+  "date": "2026-12-03",
+  "title": "Looking back on the 2026 midterms"
+ },
  "https://www.anthropic.com/research/81k-economics": {
   "date": "2026-04-22",
   "title": "What 81,000 people told us about AI economics"
@@ -1594,6 +1598,10 @@
  "https://www.anthropic.com/research/harness-design-long-running-apps": {
   "date": "2026-03-24",
   "title": "Harness design for long-running apps"
+ },
+ "https://www.anthropic.com/research/honeytokens": {
+  "date": "2026-12-03",
+  "title": "Containing AI agents with honeytokens"
  },
  "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic": {
   "date": "2025-12-02",
