@@ -1707,6 +1707,10 @@
   "date": "2026-02-18",
   "title": "Measuring AI agent autonomy in practice"
  },
+ "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "date": "2026-12-04",
+  "title": "Measuring model capabilities for pacing the frontier"
+ },
  "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning": {
   "date": "2023-07-18",
   "title": "Measuring faithfulness in Chain-of-Thought reasoning"
