@@ -1731,6 +1731,10 @@
   "date": "2026-11-25",
   "title": "Migrating our Messages API to Rust"
  },
+ "https://www.anthropic.com/research/multi-agent-governance": {
+  "date": "2026-12-09",
+  "title": "The political economy of multi-agent governance"
+ },
  "https://www.anthropic.com/research/multi-agent-research-system": {
   "date": "2025-06-13",
   "title": "How we built our multi-agent research system"
@@ -1750,6 +1754,10 @@
  "https://www.anthropic.com/research/natural-language-autoencoders": {
   "date": "2026-05-07",
   "title": "Natural Language Autoencoders"
+ },
+ "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+  "date": "2026-12-08",
+  "title": "Using Claude to find a new dwarf planet candidate in public telescope data"
  },
  "https://www.anthropic.com/research/next-generation-constitutional-classifiers": {
   "date": "2026-01-09",
@@ -1994,6 +2002,14 @@
  "https://www.anthropic.com/research/what-work-can-robots-do": {
   "date": "2026-09-30",
   "title": "Can we predict the jobs robots will do?"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-01": {
+  "date": "2026-08-12",
+  "title": "An Evidence Review of Worker Retraining"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-02": {
+  "date": "2026-09-09",
+  "title": "Economic Scenarios for Transformative AI"
  },
  "https://www.anthropic.com/research/working-papers/2026-03": {
   "date": "2026-12-07",
