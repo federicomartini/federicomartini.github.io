@@ -943,6 +943,10 @@
   "date": "2026-02-24",
   "title": "Responsible Scaling Policy Version 3.0"
  },
+ "https://www.anthropic.com/news/risk-report-updates": {
+  "date": "2026-12-10",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+ },
  "https://www.anthropic.com/news/roadshow-launch": {
   "date": "2026-11-10",
   "title": "Anthropic launches roadshow for proposed initial public offering"
@@ -1158,6 +1162,10 @@
  "https://www.anthropic.com/research/accelerating-scientific-research": {
   "date": "2026-01-15",
   "title": "How scientists use Claude to accelerate research"
+ },
+ "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+  "date": "2026-12-10",
+  "title": "Understanding the acceleration in AI capabilities"
  },
  "https://www.anthropic.com/research/advanced-tool-use": {
   "date": "2025-11-24",
@@ -2014,6 +2022,10 @@
  "https://www.anthropic.com/research/working-papers/2026-03": {
   "date": "2026-12-07",
   "title": "Coding Agents in the Social Sciences"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-04": {
+  "date": "2026-12-10",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress"
  },
  "https://www.anthropic.com/research/working-with-ai": {
   "date": "2026-11-23",
