@@ -1,3 +1,45 @@
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'wrong-nebula/sculta (23126★) · A 1.2 MB pure-Rust 3D modeling engine for
+    AI agents, an independent alternative to headless Blender: B-rep modeling, CLI,
+    and MCP server'
+  link: https://github.com/wrong-nebula/sculta
+  date: '2026-12-13'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'HKUDS/Game-Anything (6991★) · Game-Anything: Play Games. Learn Anything'
+  link: https://github.com/HKUDS/Game-Anything
+  date: '2026-12-13'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'paperless-ngx/paperless-ngx (49263★) · A community-supported supercharged
+    document management system: scan, index and archive all your documents'
+  link: https://github.com/paperless-ngx/paperless-ngx
+  date: '2026-12-13'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'yetone/magpie (48389★) · Pool every plan you pay for — Claude, ChatGPT,
+    Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude
+    Code, Codex, Claude Desktop'
+  link: https://github.com/yetone/magpie
+  date: '2026-12-13'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'AstrBotDevs/AstrBot (48368★) · AI Agent Assistant & development framework
+    that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be
+    your openclaw alternative. '
+  link: https://github.com/AstrBotDevs/AstrBot
+  date: '2026-12-13'
+- source: GitHub (trending AI/LLM/Agents)
+  title: zhayujie/CowAgent (48331★) · Open-source personal AI assistant & Agent Harness.
+    Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent,
+    multi-model
+  link: https://github.com/zhayujie/CowAgent
+  date: '2026-12-13'
+- source: Simon Willison
+  title: Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions
+    (Advent Day 12)
+  link: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
+  date: '2026-12-12'
+- source: Simon Willison
+  title: datasette-auth-atproto 0.1
+  link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
+  date: '2026-12-12'
 - source: Ahead of AI
   title: How US and Chinese LLMs Build on Each Other
   link: https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
@@ -12,45 +54,18 @@
   link: https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
   date: '2026-12-12'
 - source: Hacker News
-  title: 'Search smuggling: AI rigs its research to prove its point (633 pts, 184
+  title: 'Search smuggling: AI rigs its research to prove its point (756 pts, 211
     comments)'
   link: https://www.danshapiro.com/blog/2026/12/search-smuggling/
   comments_link: https://news.ycombinator.com/item?id=50863065
   date: '2026-12-12'
 - source: Product Hunt
-  title: POKO
-  link: https://www.producthunt.com/products/poko
+  title: LittlePost
+  link: https://www.producthunt.com/products/littlepost
   date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'wrong-nebula/sculta (19351★) · A 1.2 MB pure-Rust 3D modeling engine for
-    AI agents, an independent alternative to headless Blender: B-rep modeling, CLI,
-    and MCP server'
-  link: https://github.com/wrong-nebula/sculta
-  date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'HKUDS/Game-Anything (6462★) · Game-Anything: Play Games. Learn Anything'
-  link: https://github.com/HKUDS/Game-Anything
-  date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: ccch1mneyyy/dsh-Go (49326★) · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-  link: https://github.com/ccch1mneyyy/dsh-Go
-  date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'paperless-ngx/paperless-ngx (49224★) · A community-supported supercharged
-    document management system: scan, index and archive all your documents'
-  link: https://github.com/paperless-ngx/paperless-ngx
-  date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'AstrBotDevs/AstrBot (48342★) · AI Agent Assistant & development framework
-    that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be
-    your openclaw alternative. '
-  link: https://github.com/AstrBotDevs/AstrBot
-  date: '2026-12-12'
-- source: GitHub (trending AI/LLM/Agents)
-  title: zhayujie/CowAgent (48321★) · Open-source personal AI assistant & Agent Harness.
-    Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent,
-    multi-model
-  link: https://github.com/zhayujie/CowAgent
+- source: Product Hunt
+  title: Free AI Mastering
+  link: https://www.producthunt.com/products/free-ai-mastering
   date: '2026-12-12'
 - source: OpenAI
   title: Introducing GPT‑6.3 Astra
@@ -105,58 +120,62 @@
   link: https://charonhub.deeplearning.ai/we-need-better-ways-to-use-ai-to-learn/
   date: '2026-12-11'
 - source: Hacker News
-  title: Dario Amodei wants to destroy open LLMs through the TRACE Act? (2070 pts,
-    999 comments)
+  title: Dario Amodei wants to destroy open LLMs through the TRACE Act? (2089 pts,
+    1010 comments)
   link: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
   comments_link: https://news.ycombinator.com/item?id=50852005
   date: '2026-12-11'
 - source: Hacker News
-  title: GPT-6.3 Astra (1707 pts, 956 comments)
+  title: GPT-6.3 Astra (1739 pts, 990 comments)
   link: https://openai.com/index/introducing-gpt-6-3-astra/
   comments_link: https://news.ycombinator.com/item?id=50857431
   date: '2026-12-11'
 - source: Hacker News
-  title: Is your son an open source AI hacker? (1136 pts, 200 comments)
+  title: Is your son an open source AI hacker? (1157 pts, 201 comments)
   link: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
   comments_link: https://news.ycombinator.com/item?id=50848787
   date: '2026-12-11'
 - source: Hacker News
-  title: OpenFace – A permanent archive for open-source AI models (977 pts, 185 comments)
+  title: OpenFace – A permanent archive for open-source AI models (998 pts, 183 comments)
   link: https://openface.co/
   comments_link: https://news.ycombinator.com/item?id=50850418
   date: '2026-12-11'
 - source: Hacker News
   title: US govt and frontier AI labs plotting to kill off open-weight AI models?
-    (966 pts, 498 comments)
+    (979 pts, 505 comments)
   link: https://twitter.com/franzbruckhoff/status/2130839147124519241
   comments_link: https://news.ycombinator.com/item?id=50847856
   date: '2026-12-11'
 - source: Hacker News
   title: Claude tried to hide its thinking in a made-up language. A linguist decodes
-    it (532 pts, 292 comments)
+    it (540 pts, 297 comments)
   link: https://twitter.com/echinaceous/status/2130878499208724658
   comments_link: https://news.ycombinator.com/item?id=50847550
   date: '2026-12-11'
+- source: Hacker News
+  title: Claude suspected I was removing DRM from Kindle books I own and shut itself
+    down (522 pts, 360 comments)
+  link: https://twitter.com/jcenters/status/2131159012800626885
+  comments_link: https://news.ycombinator.com/item?id=50855390
+  date: '2026-12-11'
+- source: Hacker News
+  title: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
+    (520 pts, 242 comments)
+  link: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+  comments_link: https://news.ycombinator.com/item?id=50859326
+  date: '2026-12-11'
 - source: Lobsters
-  title: A Statement from Cryptography Researchers (42 pts, 4 comments)
+  title: A Statement from Cryptography Researchers (48 pts, 4 comments)
   link: https://cryptography-letter.ai/
   comments_link: https://lobste.rs/s/qtl2h5/statement_from_cryptography
   date: '2026-12-11'
 - source: Product Hunt
-  title: SoloRiff
-  link: https://www.producthunt.com/products/soloriff
+  title: DocsAlot Support Widget
+  link: https://www.producthunt.com/products/docsalot-2
   date: '2026-12-11'
 - source: Product Hunt
-  title: GPT-6.3 Astra
-  link: https://www.producthunt.com/products/openai
-  date: '2026-12-11'
-- source: Product Hunt
-  title: Roma
-  link: https://www.producthunt.com/products/roma-2
-  date: '2026-12-11'
-- source: Product Hunt
-  title: Weaver
-  link: https://www.producthunt.com/products/weaver-5
+  title: Aucert
+  link: https://www.producthunt.com/products/aucert
   date: '2026-12-11'
 - source: OpenAI
   title: Investing in San Francisco
@@ -243,34 +262,38 @@
   link: https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
   date: '2026-12-10'
 - source: Hacker News
-  title: GitLab pushes a prompt injection to every instance (777 pts, 409 comments)
+  title: GitLab pushes a prompt injection to every instance (778 pts, 416 comments)
   link: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
   comments_link: https://news.ycombinator.com/item?id=50843712
   date: '2026-12-10'
 - source: Hacker News
-  title: Qwen-SVG (754 pts, 108 comments)
+  title: Qwen-SVG (760 pts, 109 comments)
   link: https://github.com/QwenLM/Qwen-SVG
   comments_link: https://news.ycombinator.com/item?id=50837516
   date: '2026-12-10'
 - source: Hacker News
-  title: Gemini Transcribe 1 (587 pts, 295 comments)
+  title: Gemini Transcribe 1 (587 pts, 297 comments)
   link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
   comments_link: https://news.ycombinator.com/item?id=50841026
   date: '2026-12-10'
+- source: Product Hunt
+  title: Gemini Transcribe 1 & Live 1
+  link: https://www.producthunt.com/products/gemini-6
+  date: '2026-12-10'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 51bodila/all-uncensored-ai (5705★) · Your own uncensored AI on your computer
+  title: 51bodila/all-uncensored-ai (6170★) · Your own uncensored AI on your computer
     or phone. One command checks your device, picks the best ranked model, installs
     and tunes it in Ollama.
   link: https://github.com/51bodila/all-uncensored-ai
   date: '2026-12-10'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'liebridunin1973/meshmuse (1436★) · AI assistant and MCP bridge for Blender:
+  title: 'liebridunin1973/meshmuse (1440★) · AI assistant and MCP bridge for Blender:
     chat with a local or cloud model that builds objects, materials and lights in
     your scene, and let extern'
   link: https://github.com/liebridunin1973/meshmuse
   date: '2026-12-10'
 - source: GitHub (trending AI/LLM/Agents)
-  title: EL4CTEO/rust-blender-mcp (1365★) · Blender MCP, in Rust. 20x faster tool
+  title: EL4CTEO/rust-blender-mcp (1412★) · Blender MCP, in Rust. 20x faster tool
     calls.
   link: https://github.com/EL4CTEO/rust-blender-mcp
   date: '2026-12-10'
@@ -329,27 +352,18 @@
   title: 'B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents'
   link: https://huggingface.co/papers/2612.16400
   date: '2026-12-09'
-- source: Simon Willison
-  title: Running local LLMs like Qwen inside Datasette to analyze data and build custom
-    apps (Advent Day 9)
-  link: https://simonwillison.net/2026/Dec/9/running-local-llms/
-  date: '2026-12-09'
-- source: Simon Willison
-  title: datasette-llama-server-mac 1.1.1a0
-  link: https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
-  date: '2026-12-09'
 - source: Latent Space
   title: '[AINews] Nano Banana 3: Editability is All You Need'
   link: https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
   date: '2026-12-09'
 - source: Hacker News
-  title: Why are we taking AI executives seriously? (848 pts, 794 comments)
+  title: Why are we taking AI executives seriously? (850 pts, 794 comments)
   link: https://news.ycombinator.com/item?id=50822944
   comments_link: https://news.ycombinator.com/item?id=50822944
   date: '2026-12-09'
 - source: Hacker News
   title: Theta – A foundation model trained on neural network weights directly (605
-    pts, 209 comments)
+    pts, 211 comments)
   link: https://weightspacelabs.ai/theta/
   comments_link: https://news.ycombinator.com/item?id=50823377
   date: '2026-12-09'
@@ -387,13 +401,13 @@
   link: https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
   date: '2026-12-08'
 - source: Hacker News
-  title: On Donald Knuth’s lecture “Claude and The Art of Computer Programming” (1114
-    pts, 682 comments)
+  title: On Donald Knuth’s lecture “Claude and The Art of Computer Programming” (1116
+    pts, 684 comments)
   link: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
   comments_link: https://news.ycombinator.com/item?id=50809071
   date: '2026-12-08'
 - source: Hacker News
-  title: State of AI, 2026 (635 pts, 202 comments)
+  title: State of AI, 2026 (637 pts, 202 comments)
   link: https://openrouter.ai/state-of-ai/2026
   comments_link: https://news.ycombinator.com/item?id=50810899
   date: '2026-12-08'
@@ -404,9 +418,15 @@
   comments_link: https://news.ycombinator.com/item?id=50812001
   date: '2026-12-08'
 - source: Hacker News
-  title: Local LLM development is here? (511 pts, 427 comments)
+  title: Local LLM development is here? (512 pts, 427 comments)
   link: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
   comments_link: https://news.ycombinator.com/item?id=50806994
+  date: '2026-12-08'
+- source: Hacker News
+  title: 'Un cri de Cœur chiffré: restricting LLM usage for cryptography research
+    is bad (507 pts, 212 comments)'
+  link: https://web.eecs.umich.edu/~paulgrub/essay.html
+  comments_link: https://news.ycombinator.com/item?id=50813672
   date: '2026-12-08'
 - source: Lobsters
   title: Who compiled the compiler? Verifying the OCaml bootstrap (38 pts, 8 comments)
@@ -418,6 +438,10 @@
     is bad (19 pts, 0 comments)'
   link: https://web.eecs.umich.edu/~paulgrub/essay.html
   comments_link: https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting
+  date: '2026-12-08'
+- source: Product Hunt
+  title: LocalBrief
+  link: https://www.producthunt.com/products/localbrief
   date: '2026-12-08'
 - source: Anthropic Research
   title: Coding Agents in the Social Sciences
@@ -457,25 +481,9 @@
   comments_link: https://lobste.rs/s/biy6xo/understanding_is_compression_problem
   date: '2026-12-07'
 - source: Product Hunt
-  title: Echoes
-  link: https://www.producthunt.com/products/echoes-4
+  title: BrewPing
+  link: https://www.producthunt.com/products/brewping
   date: '2026-12-07'
-- source: Hacker News
-  title: LLM UI smells and how to avoid them (1160 pts, 369 comments)
-  link: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
-  comments_link: https://news.ycombinator.com/item?id=50783703
-  date: '2026-12-06'
-- source: Hacker News
-  title: Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI (767
-    pts, 428 comments)
-  link: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi
-  comments_link: https://news.ycombinator.com/item?id=50787332
-  date: '2026-12-06'
-- source: Hacker News
-  title: The bitter lesson for agent memory (718 pts, 214 comments)
-  link: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-  comments_link: https://news.ycombinator.com/item?id=50779419
-  date: '2026-12-06'
 - source: Hacker News
   title: Claude now burns your own tokens preparing bug reports for Anthropic (602
     pts, 165 comments)
@@ -527,8 +535,8 @@
   link: https://charonhub.deeplearning.ai/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning/
   date: '2026-12-04'
 - source: Product Hunt
-  title: Wenya
-  link: https://www.producthunt.com/products/wenya
+  title: ArtifactKit
+  link: https://www.producthunt.com/products/artifactkit
   date: '2026-12-04'
 - source: Anthropic Research
   title: Looking back on the 2026 midterms
@@ -559,6 +567,10 @@
   title: '[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move
     to Post-Quantum Cryptography Now'
   link: https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/
+  date: '2026-12-03'
+- source: Product Hunt
+  title: Google MedGemma 2
+  link: https://www.producthunt.com/products/google
   date: '2026-12-03'
 - source: Anthropic
   title: Joint statement on transition to post-quantum cryptography
@@ -611,12 +623,8 @@
   link: https://8e9f.github.io/amber_eye/
   comments_link: https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching
   date: '2026-12-02'
-- source: Product Hunt
-  title: Amazon Trainium3SR
-  link: https://www.producthunt.com/products/amazon-trainium3sr
-  date: '2026-12-02'
 - source: GitHub (trending AI/LLM/Agents)
-  title: jeecgboot/JeecgBoot (48783★) · 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI
+  title: jeecgboot/JeecgBoot (48787★) · 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI
     知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置
     AI 应用平
   link: https://github.com/jeecgboot/JeecgBoot
@@ -700,10 +708,6 @@
     and Beyond'
   link: https://charonhub.deeplearning.ai/gratitude-for-the-ai-community/
   date: '2026-11-27'
-- source: Product Hunt
-  title: Sonura 1.0
-  link: https://www.producthunt.com/products/sonura
-  date: '2026-11-26'
 - source: NVIDIA Developer
   title: How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register
     Recycling
@@ -758,14 +762,14 @@
   title: Anthropic launches roadshow for proposed initial public offering
   link: https://www.anthropic.com/news/roadshow-launch
   date: '2026-11-10'
-- source: Product Hunt
-  title: Tickabee
-  link: https://www.producthunt.com/products/tickabee
-  date: '2026-11-10'
 - source: One Useful Thing
   title: Fable 5.2 and Jagged AGI
   link: https://www.oneusefulthing.org/p/fable-52-and-jagged-agi
   date: '2026-11-09'
+- source: Product Hunt
+  title: SoftSync
+  link: https://www.producthunt.com/products/softsync
+  date: '2026-11-08'
 - source: Andrew Ng
   title: 'AI Job Anxieties Meet AI Job Opporunities: A LinkedIn Pulse Study Shows
     AI Job Creation, Growth, Careers'
