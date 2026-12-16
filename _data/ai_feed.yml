@@ -1,38 +1,106 @@
+- source: OpenAI
+  title: How Deutsche Telekom turns conversation into connection
+  link: https://openai.com/business/customer-stories/deutsche-telekom-iaw
+  date: '2026-12-16'
+- source: Anthropic
+  title: Advancing the Model Hardware Standard with Arm
+  link: https://www.anthropic.com/news/model-hardware-standard-arm
+  date: '2026-12-16'
+- source: NVIDIA Developer
+  title: Build Your Next AI Project Using Open Models on NVIDIA Jetson
+  link: https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
+  date: '2026-12-16'
+- source: Google DeepMind
+  title: Advancing frontier cyber defense with Gemini Titanium
+  link: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+  date: '2026-12-16'
+- source: MIT Technology Review
+  title: Bots have taken over the internet. The data confirms it
+  link: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
+  date: '2026-12-16'
+- source: MIT Technology Review
+  title: Modernizing enterprise infrastructure for AI
+  link: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+  date: '2026-12-16'
+- source: MIT Technology Review
+  title: Making data security an advantage in the AI era
+  link: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+  date: '2026-12-16'
+- source: Hugging Face Blog
+  title: Hugging Face Memo Series
+  link: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+  date: '2026-12-16'
+- source: Hugging Face Blog
+  title: 'tokenizers v1.0.0: Faster. Correct. Everywhere.'
+  link: https://huggingface.co/blog/tokenizers-v1-release
+  date: '2026-12-16'
+- source: Simon Willison
+  title: datasette 1.0a49
+  link: https://simonwillison.net/2026/Dec/16/datasette/
+  date: '2026-12-16'
+- source: Latent Space
+  title: '[AINews] GPT-6.3 Unshreds Paper and Shreds Minds'
+  link: https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/
+  date: '2026-12-16'
+- source: Hacker News
+  title: We call upon Congress to protect open source and open-weight A.I. (1068 pts,
+    346 comments)
+  link: https://openintelligence.foundation/protect-open-models/
+  comments_link: https://news.ycombinator.com/item?id=50913048
+  date: '2026-12-16'
+- source: Product Hunt
+  title: Willow Notetaker
+  link: https://www.producthunt.com/products/willow-voice
+  date: '2026-12-16'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'walidboulanouar/freefall (7125★) · The #1 open-source alternative to OpenAI
+  title: 'walidboulanouar/freefall (15778★) · The #1 open-source alternative to OpenAI
     Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.'
   link: https://github.com/walidboulanouar/freefall
   date: '2026-12-16'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'paperless-ngx/paperless-ngx (49355★) · A community-supported supercharged
-    document management system: scan, index and archive all your documents'
-  link: https://github.com/paperless-ngx/paperless-ngx
+  title: 'HKUDS/Game-Anything (8000★) · Game-Anything: Play Games. Learn Anything'
+  link: https://github.com/HKUDS/Game-Anything
   date: '2026-12-16'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'yetone/magpie (49141★) · Pool every plan you pay for — Claude, ChatGPT,
+  title: erkamyaman/sleepytoken (1972★) · Spends your leftover AI tokens while you
+    sleep, turning the ideas in your notes into projects.
+  link: https://github.com/erkamyaman/sleepytoken
+  date: '2026-12-16'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'yetone/magpie (49475★) · Pool every plan you pay for — Claude, ChatGPT,
     Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude
     Code, Codex, Claude Desktop'
   link: https://github.com/yetone/magpie
   date: '2026-12-16'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'AstrBotDevs/AstrBot (48466★) · AI Agent Assistant & development framework
-    that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be
-    your openclaw alternative. '
+  title: 'paperless-ngx/paperless-ngx (49370★) · A community-supported supercharged
+    document management system: scan, index and archive all your documents'
+  link: https://github.com/paperless-ngx/paperless-ngx
+  date: '2026-12-16'
+- source: GitHub (trending AI/LLM/Agents)
+  title: AstrBotDevs/AstrBot (48490★) · AI Agent Assistant & development framework
+    that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
   link: https://github.com/AstrBotDevs/AstrBot
   date: '2026-12-16'
 - source: GitHub (trending AI/LLM/Agents)
-  title: LibreChat-AI/LibreChat (48253★) · The open-source, self-hosted AI platform.
+  title: zhayujie/CowAgent (48368★) · Open-source personal AI assistant & Agent Harness.
+    Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent,
+    multi-model
+  link: https://github.com/zhayujie/CowAgent
+  date: '2026-12-16'
+- source: GitHub (trending AI/LLM/Agents)
+  title: LibreChat-AI/LibreChat (48280★) · The open-source, self-hosted AI platform.
     Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features
     Agents, Subagents, MCP
   link: https://github.com/LibreChat-AI/LibreChat
   date: '2026-12-16'
 - source: OpenAI
-  title: The judgement bubble
-  link: https://openai.com/index/the-judgement-bubble
-  date: '2026-12-15'
-- source: OpenAI
   title: Dynamic Weird Machine Programming
   link: https://openai.com/index/dynamic-weird-machine-programming
+  date: '2026-12-15'
+- source: OpenAI
+  title: The judgement bubble
+  link: https://openai.com/index/the-judgement-bubble
   date: '2026-12-15'
 - source: OpenAI
   title: AI use is accelerating. So is the gap between companies.
@@ -127,28 +195,28 @@
   link: https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/
   date: '2026-12-15'
 - source: Hacker News
-  title: GPT-6.3 Astra is a beast at video creation and 3D modeling (899 pts, 429
+  title: GPT-6.3 Astra is a beast at video creation and 3D modeling (930 pts, 449
     comments)
   link: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
   comments_link: https://news.ycombinator.com/item?id=50899404
   date: '2026-12-15'
-- source: Product Hunt
-  title: Stoic Browser
-  link: https://www.producthunt.com/products/stoic-browser
+- source: Hacker News
+  title: Gemini Decision 2 (545 pts, 160 comments)
+  link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+  comments_link: https://news.ycombinator.com/item?id=50911482
+  date: '2026-12-15'
+- source: Hacker News
+  title: Go Contributions in the LLM Era (496 pts, 183 comments)
+  link: https://go.dev/blog/llm-era
+  comments_link: https://news.ycombinator.com/item?id=50905666
   date: '2026-12-15'
 - source: Product Hunt
-  title: Stack Overflow for Agents
-  link: https://www.producthunt.com/products/stack-overflow
+  title: Kea by Heard Labs
+  link: https://www.producthunt.com/products/kea-by-heard-labs
   date: '2026-12-15'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'HKUDS/Game-Anything (7782★) · Game-Anything: Play Games. Learn Anything'
-  link: https://github.com/HKUDS/Game-Anything
-  date: '2026-12-15'
-- source: GitHub (trending AI/LLM/Agents)
-  title: zhayujie/CowAgent (48350★) · Open-source personal AI assistant & Agent Harness.
-    Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent,
-    multi-model
-  link: https://github.com/zhayujie/CowAgent
+- source: Product Hunt
+  title: Google Lyria 4
+  link: https://www.producthunt.com/products/google
   date: '2026-12-15'
 - source: OpenAI
   title: OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
@@ -167,12 +235,8 @@
   link: https://openai.com/index/is-insurance-the-answer
   date: '2026-12-14'
 - source: OpenAI
-  title: Ollive AI keeps agents in check with the Decisions API and Codex
-  link: https://openai.com/business/customer-stories/ollive-ai-decisions-api
-  date: '2026-12-14'
-- source: OpenAI
-  title: At CodeRabbit, a designer turns ideas into software with Codex
-  link: https://openai.com/business/customer-stories/coderabbit-design-production-codex
+  title: How teams across MIXI build software with Codex
+  link: https://openai.com/business/customer-stories/mixi-codex
   date: '2026-12-14'
 - source: NVIDIA Developer
   title: NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera
@@ -195,6 +259,24 @@
   title: Doctors are getting paid $500 an hour to create AI clones of themselves
   link: https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
   date: '2026-12-14'
+- source: Hugging Face Papers
+  title: Estimating LLM Serving Latency Near and Beyond the Training Data
+  link: https://huggingface.co/papers/2612.25078
+  date: '2026-12-14'
+- source: Hugging Face Papers
+  title: Rethinking Semantic Segmentation Strategies for Earth Observation Foundation
+    Models
+  link: https://huggingface.co/papers/2612.24482
+  date: '2026-12-14'
+- source: Hugging Face Papers
+  title: 'More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One
+    Agent Knows'
+  link: https://huggingface.co/papers/2612.24280
+  date: '2026-12-14'
+- source: Hugging Face Papers
+  title: 'CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers'
+  link: https://huggingface.co/papers/2612.24625
+  date: '2026-12-14'
 - source: Simon Willison
   title: Refactoring tables in Datasette with "extract columns" (Datasette Advent
     Day 14)
@@ -209,76 +291,61 @@
   link: https://simonwillison.net/2026/Dec/14/sqlite-utils/
   date: '2026-12-14'
 - source: Hacker News
-  title: DeepSeek-v4.1-Flash-1214 (2326 pts, 997 comments)
+  title: DeepSeek-v4.1-Flash-1214 (2350 pts, 1004 comments)
   link: https://api-docs.deepseek.com/zh-cn/updates/
   comments_link: https://news.ycombinator.com/item?id=50889013
   date: '2026-12-14'
 - source: Hacker News
-  title: 'Ask HN: How do you deal with AI anxiety? (669 pts, 750 comments)'
+  title: 'Ask HN: How do you deal with AI anxiety? (673 pts, 760 comments)'
   link: https://news.ycombinator.com/item?id=50890747
   comments_link: https://news.ycombinator.com/item?id=50890747
   date: '2026-12-14'
 - source: Hacker News
-  title: Gemini Agent (624 pts, 312 comments)
+  title: Gemini Agent (629 pts, 324 comments)
   link: https://gemini.google/overview/agent/
   comments_link: https://news.ycombinator.com/item?id=50893169
   date: '2026-12-14'
 - source: Lobsters
-  title: A Language For Nobody (71 pts, 19 comments)
+  title: A Language For Nobody (73 pts, 19 comments)
   link: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
   comments_link: https://lobste.rs/s/byrvks/language_for_nobody
   date: '2026-12-14'
 - source: Lobsters
-  title: horb of the mivvel (53 pts, 7 comments)
+  title: horb of the mivvel (54 pts, 7 comments)
   link: https://dn42.burble.com/additional/horb/
   comments_link: https://lobste.rs/s/bbxemn/horb_mivvel
   date: '2026-12-14'
 - source: Product Hunt
-  title: Skydive in ChatGPT
-  link: https://www.producthunt.com/products/openai
+  title: Tempo
+  link: https://www.producthunt.com/products/tempo-labs
   date: '2026-12-14'
 - source: Product Hunt
-  title: Rook-1
-  link: https://www.producthunt.com/products/staysecure-2
+  title: Zots
+  link: https://www.producthunt.com/products/zots
   date: '2026-12-14'
 - source: Product Hunt
-  title: AgentJam
-  link: https://www.producthunt.com/products/agentjam
+  title: viewtower.ai
+  link: https://www.producthunt.com/products/viewtower-ai
   date: '2026-12-14'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 51bodila/all-uncensored-ai (7010★) · Your own uncensored AI on your computer
+  title: 51bodila/all-uncensored-ai (7113★) · Your own uncensored AI on your computer
     or phone. One command checks your device, picks the best ranked model, installs
     and tunes it in Ollama.
   link: https://github.com/51bodila/all-uncensored-ai
   date: '2026-12-14'
 - source: GitHub (trending AI/LLM/Agents)
-  title: erkamyaman/sleepytoken (1842★) · Spends your leftover AI tokens while you
-    sleep, turning the ideas in your notes into projects.
-  link: https://github.com/erkamyaman/sleepytoken
-  date: '2026-12-14'
-- source: GitHub (trending AI/LLM/Agents)
-  title: EL4CTEO/rust-blender-mcp (1516★) · Blender MCP, in Rust. 20x faster tool
+  title: EL4CTEO/rust-blender-mcp (1542★) · Blender MCP, in Rust. 20x faster tool
     calls.
   link: https://github.com/EL4CTEO/rust-blender-mcp
   date: '2026-12-14'
 - source: Hugging Face Papers
-  title: 'Operator Language Model: a world model of PDEs with the precision of numerical
-    solvers'
-  link: https://huggingface.co/papers/2612.22806
-  date: '2026-12-13'
-- source: Hugging Face Papers
-  title: 'HiDream Video: Advancing Physical and Causal Intelligence from Native Generation
-    to Agentic, Programmable, and Interactive Worlds'
-  link: https://huggingface.co/papers/2612.22396
+  title: Fish Audio Automatic Turn Detection Technical Report
+  link: https://huggingface.co/papers/2612.21921
   date: '2026-12-13'
 - source: Simon Willison
   title: shot-scraper video, to help agents make videos of their work (Datasette Advent
     Day 13)
   link: https://simonwillison.net/2026/Dec/13/shot-scraper-video/
-  date: '2026-12-13'
-- source: Simon Willison
-  title: GPT-6.3 Astra is a beast at video creation and 3D modeling
-  link: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
   date: '2026-12-13'
 - source: Ahead of AI
   title: How US and Chinese LLMs Build on Each Other
@@ -294,16 +361,24 @@
   link: https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
   date: '2026-12-12'
 - source: Hacker News
-  title: 'Search smuggling: AI rigs its research to prove its point (788 pts, 219
+  title: 'Search smuggling: AI rigs its research to prove its point (789 pts, 220
     comments)'
   link: https://www.danshapiro.com/blog/2026/12/search-smuggling/
   comments_link: https://news.ycombinator.com/item?id=50863065
   date: '2026-12-12'
 - source: Hacker News
-  title: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors (702
-    pts, 267 comments)
+  title: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors (704
+    pts, 269 comments)
   link: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
   comments_link: https://news.ycombinator.com/item?id=50869724
+  date: '2026-12-12'
+- source: Product Hunt
+  title: CapTable by Lovie
+  link: https://www.producthunt.com/products/captable-by-lovie
+  date: '2026-12-12'
+- source: Product Hunt
+  title: Freesolo Gym
+  link: https://www.producthunt.com/products/freesolo-gym
   date: '2026-12-12'
 - source: NVIDIA Developer
   title: 'Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA
@@ -328,8 +403,14 @@
   link: https://huggingface.co/blog/hf-s3ream
   date: '2026-12-11'
 - source: Hugging Face Papers
-  title: 'HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?'
-  link: https://huggingface.co/papers/2612.20086
+  title: 'Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework,
+    Empirical Analysis, and Research Roadmap'
+  link: https://huggingface.co/papers/2612.20089
+  date: '2026-12-11'
+- source: Hugging Face Papers
+  title: 'EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating
+    for Vision-Language Models'
+  link: https://huggingface.co/papers/2612.20218
   date: '2026-12-11'
 - source: Andrew Ng
   title: 'We Need Better Ways to Use AI to Learn: Chatbots were trained to get things
@@ -337,29 +418,29 @@
   link: https://charonhub.deeplearning.ai/we-need-better-ways-to-use-ai-to-learn/
   date: '2026-12-11'
 - source: Hacker News
-  title: Dario Amodei wants to destroy open LLMs through the TRACE Act? (2104 pts,
+  title: Dario Amodei wants to destroy open LLMs through the TRACE Act? (2105 pts,
     1023 comments)
   link: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
   comments_link: https://news.ycombinator.com/item?id=50852005
   date: '2026-12-11'
 - source: Hacker News
-  title: GPT-6.3 Astra (1777 pts, 1008 comments)
+  title: GPT-6.3 Astra (1777 pts, 1009 comments)
   link: https://openai.com/index/introducing-gpt-6-3-astra/
   comments_link: https://news.ycombinator.com/item?id=50857431
   date: '2026-12-11'
 - source: Hacker News
-  title: Is your son an open source AI hacker? (1164 pts, 203 comments)
+  title: Is your son an open source AI hacker? (1166 pts, 203 comments)
   link: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
   comments_link: https://news.ycombinator.com/item?id=50848787
   date: '2026-12-11'
 - source: Hacker News
-  title: OpenFace – A permanent archive for open-source AI models (1010 pts, 185 comments)
+  title: OpenFace – A permanent archive for open-source AI models (1011 pts, 185 comments)
   link: https://openface.co/
   comments_link: https://news.ycombinator.com/item?id=50850418
   date: '2026-12-11'
 - source: Hacker News
   title: US govt and frontier AI labs plotting to kill off open-weight AI models?
-    (986 pts, 510 comments)
+    (987 pts, 510 comments)
   link: https://twitter.com/franzbruckhoff/status/2130839147124519241
   comments_link: https://news.ycombinator.com/item?id=50847856
   date: '2026-12-11'
@@ -377,29 +458,21 @@
   date: '2026-12-11'
 - source: Hacker News
   title: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
-    (529 pts, 244 comments)
+    (530 pts, 244 comments)
   link: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
   comments_link: https://news.ycombinator.com/item?id=50859326
-  date: '2026-12-11'
-- source: Product Hunt
-  title: SciSpace API
-  link: https://www.producthunt.com/products/typeset
-  date: '2026-12-11'
-- source: Product Hunt
-  title: Agent Max by Animaker
-  link: https://www.producthunt.com/products/animaker
   date: '2026-12-11'
 - source: Anthropic
   title: Updating the alignment and AI R&D risk assessments from our August Risk Report
   link: https://www.anthropic.com/news/risk-report-updates
   date: '2026-12-10'
 - source: Anthropic Research
-  title: Recursive Self-Improvement and the Pace of AI Progress
-  link: https://www.anthropic.com/research/working-papers/2026-04
-  date: '2026-12-10'
-- source: Anthropic Research
   title: Understanding the acceleration in AI capabilities
   link: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+  date: '2026-12-10'
+- source: Anthropic Research
+  title: Recursive Self-Improvement and the Pace of AI Progress
+  link: https://www.anthropic.com/research/working-papers/2026-04
   date: '2026-12-10'
 - source: Google DeepMind
   title: Accurate, robust transcription for real-world audio
@@ -413,23 +486,10 @@
   title: Training the next Olmo with Google Cloud TPUs
   link: https://huggingface.co/blog/allenai/google-cloud-neurips
   date: '2026-12-10'
-- source: Hugging Face Blog
-  title: 'QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from
-    Phone to GPU'
-  link: https://huggingface.co/blog/qvac/transcribepsy2
-  date: '2026-12-10'
-- source: Hugging Face Blog
-  title: Phonon TTS now speaks 15 languages
-  link: https://huggingface.co/blog/phonon-15-languages
-  date: '2026-12-10'
 - source: Hugging Face Papers
-  title: 'MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal
-    Contrastive On-Policy Self-Distillation'
-  link: https://huggingface.co/papers/2612.17933
-  date: '2026-12-10'
-- source: Hugging Face Papers
-  title: Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL
-  link: https://huggingface.co/papers/2612.18291
+  title: 'No More Engine Support Required: Turning Any PyTorch Model into Fast LLM
+    Inference'
+  link: https://huggingface.co/papers/2612.18018
   date: '2026-12-10'
 - source: Latent Space
   title: '[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32%
@@ -437,7 +497,7 @@
   link: https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
   date: '2026-12-10'
 - source: Hacker News
-  title: GitLab pushes a prompt injection to every instance (783 pts, 417 comments)
+  title: GitLab pushes a prompt injection to every instance (784 pts, 418 comments)
   link: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
   comments_link: https://news.ycombinator.com/item?id=50843712
   date: '2026-12-10'
@@ -447,14 +507,9 @@
   comments_link: https://news.ycombinator.com/item?id=50837516
   date: '2026-12-10'
 - source: Hacker News
-  title: Gemini Transcribe 1 (590 pts, 300 comments)
+  title: Gemini Transcribe 1 (591 pts, 300 comments)
   link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
   comments_link: https://news.ycombinator.com/item?id=50841026
-  date: '2026-12-10'
-- source: Hacker News
-  title: DeepSeek weighs $250B IPO, filing by February (483 pts, 455 comments)
-  link: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
-  comments_link: https://news.ycombinator.com/item?id=50836838
   date: '2026-12-10'
 - source: Anthropic Research
   title: The political economy of multi-agent governance
@@ -468,25 +523,13 @@
   title: Fraud prevention as a catalyst for growth
   link: https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/
   date: '2026-12-09'
-- source: Hugging Face Papers
-  title: 'OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via
-    Optimal Transport'
-  link: https://huggingface.co/papers/2612.16641
-  date: '2026-12-09'
 - source: Latent Space
   title: '[AINews] Nano Banana 3: Editability is All You Need'
   link: https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
   date: '2026-12-09'
-- source: Hacker News
-  title: Why are we taking AI executives seriously? (853 pts, 794 comments)
-  link: https://news.ycombinator.com/item?id=50822944
-  comments_link: https://news.ycombinator.com/item?id=50822944
-  date: '2026-12-09'
-- source: Hacker News
-  title: Theta – A foundation model trained on neural network weights directly (606
-    pts, 212 comments)
-  link: https://weightspacelabs.ai/theta/
-  comments_link: https://news.ycombinator.com/item?id=50823377
+- source: Product Hunt
+  title: Paradev Cloud
+  link: https://www.producthunt.com/products/superset-5
   date: '2026-12-09'
 - source: Anthropic Research
   title: Using Claude to find a new dwarf planet candidate in public telescope data
@@ -509,17 +552,14 @@
   title: The creator of Pokémon Go has built an AI model that mirrors the real world
   link: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
   date: '2026-12-08'
+- source: Hugging Face Papers
+  title: 'AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery
+    and Mobile Robots'
+  link: https://huggingface.co/papers/2612.15111
+  date: '2026-12-08'
 - source: Latent Space
   title: '[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report'
   link: https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
-  date: '2026-12-08'
-- source: Product Hunt
-  title: Karpo Land
-  link: https://www.producthunt.com/products/karpo-land
-  date: '2026-12-08'
-- source: Product Hunt
-  title: Yoob
-  link: https://www.producthunt.com/products/yoob
   date: '2026-12-08'
 - source: Anthropic Research
   title: Coding Agents in the Social Sciences
@@ -533,23 +573,14 @@
   title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
   link: https://blogs.nvidia.com/blog/neurips-open-models-research/
   date: '2026-12-07'
-- source: MIT Technology Review
-  title: AI’s cryptography scare exposed a communication problem that isn’t going
-    away
-  link: https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
-  date: '2026-12-07'
-- source: MIT Technology Review
-  title: 'OpenAI’s chief scientist: “We must establish a stopping point”'
-  link: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
-  date: '2026-12-07'
 - source: Hugging Face Papers
-  title: Coarse-to-Sparse Diffusion for Efficient Image and Video Generation
-  link: https://huggingface.co/papers/2612.10446
-  date: '2026-12-06'
+  title: 'WildTrack3D: Metric 3D Tracking in the Wild'
+  link: https://huggingface.co/papers/2612.12963
+  date: '2026-12-07'
 - source: Product Hunt
-  title: MailCheap
-  link: https://www.producthunt.com/products/mailcheap-3
-  date: '2026-12-06'
+  title: Solid Labs
+  link: https://www.producthunt.com/products/solid-labs
+  date: '2026-12-07'
 - source: Anthropic
   title: Joint statement from Anthropic and OpenAI on recent advances in cryptography
   link: https://www.anthropic.com/news/joint-statement-cryptography
@@ -587,15 +618,6 @@
   title: 'NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and
     the Bench'
   link: https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/
-  date: '2026-12-03'
-- source: MIT Technology Review
-  title: Rethinking governance for AI at scale
-  link: https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
-  date: '2026-12-03'
-- source: Hugging Face Papers
-  title: How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language
-    Navigation
-  link: https://huggingface.co/papers/2612.06975
   date: '2026-12-03'
 - source: Latent Space
   title: '[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move
@@ -639,21 +661,9 @@
   title: 'NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines'
   link: https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/
   date: '2026-12-02'
-- source: Hugging Face Papers
-  title: Agent Memory Scaling Laws for Verified Trainium Kernel Generation
-  link: https://huggingface.co/papers/2612.04978
-  date: '2026-12-02'
-- source: Latent Space
-  title: '[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?'
-  link: https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
-  date: '2026-12-02'
 - source: Mistral
   title: 'Voxtral Transcribe 3: Under the hood.'
   link: https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
-  date: '2026-12-01'
-- source: NVIDIA Developer
-  title: Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX
-  link: https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/
   date: '2026-12-01'
 - source: NVIDIA Blog
   title: 'NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing
@@ -683,10 +693,6 @@
   title: Accurate scientific data curation and citation verification with Google Antigravity
   link: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
   date: '2026-12-01'
-- source: Hugging Face Papers
-  title: 'Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions'
-  link: https://huggingface.co/papers/2612.04027
-  date: '2026-12-01'
 - source: Mistral
   title: Introducing Mistral Multimodal Embed
   link: https://mistral.ai/news/mistral-multimodal-embed/
@@ -700,11 +706,6 @@
     and Beyond'
   link: https://charonhub.deeplearning.ai/gratitude-for-the-ai-community/
   date: '2026-11-27'
-- source: Google DeepMind
-  title: 'From spectrum to structure: Identifying molecules with Mass Spec Skills
-    for Google Antigravity'
-  link: https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
-  date: '2026-11-24'
 - source: Anthropic
   title: Anthropic announces closing of initial public offering, including full exercise
     of underwriters’ option to purchase additional shares, and closing of concurrent
@@ -762,10 +763,6 @@
   title: AI for Science expands to foundations and institutions
   link: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions
   date: '2026-10-28'
-- source: Anthropic
-  title: Expanding our partnership with GSA to bring Claude to all levels of government
-  link: https://www.anthropic.com/news/expanding-partnership-gsa
-  date: '2026-10-27'
 - source: Ahead of AI
   title: 'Building Reasoning Models from the Ground Up: A Full Video Course'
   link: https://magazine.sebastianraschka.com/p/building-reasoning-models
