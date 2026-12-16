@@ -535,6 +535,10 @@
   "date": "2025-11-13",
   "title": "Disrupting an AI-orchestrated cyber espionage campaign"
  },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "date": "2026-12-15",
+  "title": "Disrupting a deceptive recruitment operation"
+ },
  "https://www.anthropic.com/news/distillation-defenses": {
   "date": "2026-10-12",
   "title": "Strengthening our defenses against distillation attacks"
@@ -878,6 +882,10 @@
  "https://www.anthropic.com/news/physical-ai": {
   "date": "",
   "title": "Physical AI"
+ },
+ "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+  "date": "2026-12-15",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies"
  },
  "https://www.anthropic.com/news/policy-recap-q4-2023": {
   "date": "2023-11-05",
@@ -1482,6 +1490,14 @@
  "https://www.anthropic.com/research/ecdsa-curve-origins": {
   "date": "2026-10-16",
   "title": "Claude reveals ECDSA curve origins"
+ },
+ "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+  "date": "2026-12-15",
+  "title": "Anthropic Economic Index data release: December 2026"
+ },
+ "https://www.anthropic.com/research/economic-index-december-2026-report": {
+  "date": "2026-12-15",
+  "title": "Anthropic Economic Index report: Undercurrents"
  },
  "https://www.anthropic.com/research/economic-index-geography": {
   "date": "2025-09-15",
