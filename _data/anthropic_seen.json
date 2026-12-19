@@ -619,6 +619,10 @@
   "date": "2026-06-02",
   "title": "Expanding Project Glasswing"
  },
+ "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+  "date": "2026-12-18",
+  "title": "Expanding our safeguards on AI research"
+ },
  "https://www.anthropic.com/news/expanding-support-for-scientists": {
   "date": "2026-08-27",
   "title": "Expanding our support for scientists"
@@ -1835,6 +1839,10 @@
   "date": "2024-04-23",
   "title": "Simple probes can catch sleeper agents"
  },
+ "https://www.anthropic.com/research/progress-on-flashprove": {
+  "date": "2026-12-17",
+  "title": "Progress on FlashProve: New features and improved efficiency"
+ },
  "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": {
   "date": "2026-11-06",
   "title": "Project EVE: Claude plays MMORPGs"
@@ -2050,6 +2058,10 @@
  "https://www.anthropic.com/research/working-papers/2026-04": {
   "date": "2026-12-10",
   "title": "Recursive Self-Improvement and the Pace of AI Progress"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-05": {
+  "date": "2026-12-16",
+  "title": "AI for Scientific Discovery: How Researchers Use Claude"
  },
  "https://www.anthropic.com/research/working-with-ai": {
   "date": "2026-11-23",
