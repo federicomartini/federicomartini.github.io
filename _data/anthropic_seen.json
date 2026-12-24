@@ -2015,6 +2015,10 @@
   "date": "2026-10-08",
   "title": "Using Claude Science to produce the first complete map of the sky in UV light"
  },
+ "https://www.anthropic.com/research/tools-for-a-golden-library": {
+  "date": "2026-12-23",
+  "title": "Tools for building a golden library for all of mathematics"
+ },
  "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models": {
   "date": "2023-06-29",
   "title": "Measuring subjective global opinions in LLMs"
