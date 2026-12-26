@@ -1,55 +1,73 @@
 - source: Simon Willison
-  title: How I build and release Datasette plugins (Datasette Advent Day 25)
-  link: https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
-  date: '2026-12-25'
-- source: Product Hunt
-  title: Neutrino-2
-  link: https://www.producthunt.com/products/neutrino-2
-  date: '2026-12-25'
+  title: Quoting Sholto Douglas, Anthropic
+  link: https://simonwillison.net/2026/Dec/26/sholto-douglas/
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'walidboulanouar/freefall (43285★) · The #1 open-source alternative to OpenAI
+  title: 'walidboulanouar/freefall (44026★) · The #1 open-source alternative to OpenAI
     Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.'
   link: https://github.com/walidboulanouar/freefall
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: nexu-io/opentv (2513★) · 🎬 Open-source Higgsfield & LibTV alternative — 200+
+  title: Bndrwe/bob (4209★) · A 3D modeling, lighting and rendering engine for AI
+    agents. One small file, no dependencies.
+  link: https://github.com/Bndrwe/bob
+  date: '2026-12-26'
+- source: GitHub (trending AI/LLM/Agents)
+  title: nexu-io/opentv (2612★) · 🎬 Open-source Higgsfield & LibTV alternative — 200+
     viral short drama & motion comic templates with 1-click remixable workflows. 🤖
     Built for 20+ coding age
   link: https://github.com/nexu-io/opentv
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: 'yushu-ing/MacOverseas (1817★) · 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与
-    Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行
-    Apple 智能。Unlock Apple '
-  link: https://github.com/yushu-ing/MacOverseas
-  date: '2026-12-25'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'paperless-ngx/paperless-ngx (49688★) · A community-supported supercharged
+  title: 'paperless-ngx/paperless-ngx (49740★) · A community-supported open-source
     document management system: scan, index and archive all your documents'
   link: https://github.com/paperless-ngx/paperless-ngx
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: AstrBotDevs/AstrBot (48820★) · 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks
+  title: AstrBotDevs/AstrBot (48842★) · 在聊天工具中打造你想要的 AI Agent。/ The building blocks
     for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development
-    framework that integr
+    framework that integrat
   link: https://github.com/AstrBotDevs/AstrBot
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: LibreChat-AI/LibreChat (48589★) · The open-source, self-hosted AI platform.
+  title: LibreChat-AI/LibreChat (48611★) · The open-source, self-hosted AI platform.
     Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features
     Agents, Subagents, MCP
   link: https://github.com/LibreChat-AI/LibreChat
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
-  title: zhayujie/CowAgent (48499★) · Open-source personal AI assistant & Agent Harness.
+  title: zhayujie/CowAgent (48518★) · Open-source personal AI assistant & Agent Harness.
     Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent,
     multi-model
   link: https://github.com/zhayujie/CowAgent
-  date: '2026-12-25'
+  date: '2026-12-26'
 - source: GitHub (trending AI/LLM/Agents)
   title: milvus-io/milvus (46954★) · Milvus is a high-performance, cloud-native vector
     database built for scalable vector ANN search
   link: https://github.com/milvus-io/milvus
+  date: '2026-12-26'
+- source: Simon Willison
+  title: Pelican brass band Christmas carols
+  link: https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+  date: '2026-12-25'
+- source: Simon Willison
+  title: How I build and release Datasette plugins (Datasette Advent Day 25)
+  link: https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
+  date: '2026-12-25'
+- source: Lobsters
+  title: 'The Grug Brained AI-Developer: An LLM appendix (43 pts, 14 comments)'
+  link: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
+  comments_link: https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix
+  date: '2026-12-25'
+- source: Product Hunt
+  title: Google Flow Agent
+  link: https://www.producthunt.com/products/google-flow
+  date: '2026-12-25'
+- source: GitHub (trending AI/LLM/Agents)
+  title: 'yushu-ing/MacOverseas (1912★) · 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与
+    Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行
+    Apple 智能。Unlock Apple '
+  link: https://github.com/yushu-ing/MacOverseas
   date: '2026-12-25'
 - source: MIT Technology Review
   title: AI is giving people an extreme case of future shock
@@ -65,39 +83,22 @@
   link: https://latent.space/p/ainews-agent-oversight/
   date: '2026-12-24'
 - source: Hacker News
-  title: Jensen Huang says Nvidia will now be a frontier AI model company (1230 pts,
-    735 comments)
+  title: Jensen Huang says Nvidia will now be a frontier AI model company (1274 pts,
+    749 comments)
   link: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
   comments_link: https://news.ycombinator.com/item?id=51036170
   date: '2026-12-24'
 - source: Hacker News
-  title: Judge bans Meta glasses in the Netherlands (1206 pts, 6 comments)
+  title: Judge bans Meta glasses in the Netherlands (1216 pts, 6 comments)
   link: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
   comments_link: https://news.ycombinator.com/item?id=51036197
   date: '2026-12-24'
 - source: Product Hunt
-  title: Vercel Drives
-  link: https://www.producthunt.com/products/vercel
-  date: '2026-12-24'
-- source: Product Hunt
-  title: Apps in ElevenCreative
-  link: https://www.producthunt.com/products/elevencreative-by-elevenlabs
-  date: '2026-12-24'
-- source: Product Hunt
-  title: Hey Mint
+  title: HeyMint
   link: https://www.producthunt.com/products/hey-mint
   date: '2026-12-24'
-- source: Product Hunt
-  title: Sound Generation in ChatGPT and Codex
-  link: https://www.producthunt.com/products/chatgpt
-  date: '2026-12-24'
 - source: GitHub (trending AI/LLM/Agents)
-  title: Bndrwe/bob (3993★) · A 3D modeling, lighting and rendering engine for AI
-    agents. One 1.25 MB file, no dependencies.
-  link: https://github.com/Bndrwe/bob
-  date: '2026-12-24'
-- source: GitHub (trending AI/LLM/Agents)
-  title: 'Sudhendra/pretrain-index (1804★) · Markdown-first pre-training knowledge
+  title: 'Sudhendra/pretrain-index (1811★) · Markdown-first pre-training knowledge
     base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified
     sources, REST/Scalar'
   link: https://github.com/Sudhendra/pretrain-index
@@ -124,6 +125,15 @@
   link: https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
   date: '2026-12-23'
 - source: Hugging Face Papers
+  title: 'PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic
+    Dithering, and Structure-Preserving Online World Models'
+  link: https://huggingface.co/papers/2612.41052
+  date: '2026-12-23'
+- source: Hugging Face Papers
+  title: Knowledge Distillation as Conditional Generation
+  link: https://huggingface.co/papers/2507.14503
+  date: '2026-12-23'
+- source: Hugging Face Papers
   title: 'RSIBench: Can AI Agents Improve Their Own Harnesses?'
   link: https://huggingface.co/papers/2612.41450
   date: '2026-12-23'
@@ -135,11 +145,6 @@
 - source: Hugging Face Papers
   title: 'World2Code: Rethinking the Role of Video Diffusion in Code World Models'
   link: https://huggingface.co/papers/2612.41084
-  date: '2026-12-23'
-- source: Hugging Face Papers
-  title: What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic
-    Contrast
-  link: https://huggingface.co/papers/2612.40749
   date: '2026-12-23'
 - source: Simon Willison
   title: Datasette Edit (Datasette Advent Day 23)
@@ -154,24 +159,32 @@
   link: https://latent.space/p/ainews-openhands-micro1/
   date: '2026-12-23'
 - source: Hacker News
-  title: Open-source AI backers are organizing for a Washington fight (1672 pts, 597
+  title: Open-source AI backers are organizing for a Washington fight (1949 pts, 702
     comments)
   link: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
   comments_link: https://news.ycombinator.com/item?id=51027595
   date: '2026-12-23'
 - source: Hacker News
-  title: 'Tell HN: Claude is stopping my everything (1640 pts, 738 comments)'
+  title: 'Tell HN: Claude is stopping my everything (1645 pts, 742 comments)'
   link: https://news.ycombinator.com/item?id=51019938
   comments_link: https://news.ycombinator.com/item?id=51019938
   date: '2026-12-23'
 - source: Lobsters
-  title: If You Give a Module a Subtype (14 pts, 2 comments)
+  title: If You Give a Module a Subtype (15 pts, 2 comments)
   link: https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html
   comments_link: https://lobste.rs/s/xertbr/if_you_give_module_subtype
   date: '2026-12-23'
 - source: Product Hunt
-  title: Fastdive
-  link: https://www.producthunt.com/products/fastdive
+  title: Second Brain for AI 4.2
+  link: https://www.producthunt.com/products/second-brain-cloudflare
+  date: '2026-12-23'
+- source: Product Hunt
+  title: Loglane
+  link: https://www.producthunt.com/products/polylane
+  date: '2026-12-23'
+- source: Product Hunt
+  title: Vercel Racing Club
+  link: https://www.producthunt.com/products/vercel
   date: '2026-12-23'
 - source: OpenAI
   title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
@@ -233,46 +246,46 @@
   date: '2026-12-22'
 - source: Hacker News
   title: Claude won't finish an XSS audit on my own website without “Defense Access”
-    (1764 pts, 524 comments)
+    (1768 pts, 526 comments)
   link: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
   comments_link: https://news.ycombinator.com/item?id=51002442
   date: '2026-12-22'
 - source: Hacker News
-  title: 'Mistral Discovery: Frontier AI in the hands of scientists (1588 pts, 335
+  title: 'Mistral Discovery: Frontier AI in the hands of scientists (1592 pts, 335
     comments)'
   link: https://mistral.ai/news/mistral-discovery/
   comments_link: https://news.ycombinator.com/item?id=51008586
   date: '2026-12-22'
 - source: Hacker News
-  title: 'Ask HN: Where did you move to from Claude Code (1405 pts, 558 comments)'
+  title: 'Ask HN: Where did you move to from Claude Code (1409 pts, 562 comments)'
   link: https://news.ycombinator.com/item?id=51002896
   comments_link: https://news.ycombinator.com/item?id=51002896
   date: '2026-12-22'
 - source: Hacker News
-  title: 'Ask HN: Any way we could have an additional, non-AI frontpage? (1325 pts,
+  title: 'Ask HN: Any way we could have an additional, non-AI frontpage? (1328 pts,
     586 comments)'
   link: https://news.ycombinator.com/item?id=51004044
   comments_link: https://news.ycombinator.com/item?id=51004044
   date: '2026-12-22'
 - source: Hacker News
-  title: I'm canceling my Anthropic Max subscription (1312 pts, 360 comments)
+  title: I'm canceling my Anthropic Max subscription (1313 pts, 361 comments)
   link: https://news.ycombinator.com/item?id=51002983
   comments_link: https://news.ycombinator.com/item?id=51002983
   date: '2026-12-22'
 - source: Hacker News
   title: DeepSeek prices may be causing Anthropic to influence government regulations
-    (1239 pts, 661 comments)
+    (1240 pts, 666 comments)
   link: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
   comments_link: https://news.ycombinator.com/item?id=51000839
   date: '2026-12-22'
 - source: Hacker News
-  title: Kimi K3.2 Flash (936 pts, 185 comments)
+  title: Kimi K3.2 Flash (936 pts, 187 comments)
   link: https://www.kimi.ai/blog/kimi-k3-2-flash
   comments_link: https://news.ycombinator.com/item?id=51000756
   date: '2026-12-22'
 - source: Hacker News
   title: Anthropic and Opus 5.6 safeguards block researching your own family tree
-    (857 pts, 144 comments)
+    (857 pts, 145 comments)
   link: https://news.ycombinator.com/item?id=51000903
   comments_link: https://news.ycombinator.com/item?id=51000903
   date: '2026-12-22'
@@ -282,8 +295,8 @@
   comments_link: https://lobste.rs/s/azcrgi/ai_programming_languages_theory
   date: '2026-12-22'
 - source: Lobsters
-  title: Investigating Pangram's false positives and building my own AI detector (50
-    pts, 11 comments)
+  title: Investigating Pangram's false positives and building my own AI detector (52
+    pts, 12 comments)
   link: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/
   comments_link: https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives
   date: '2026-12-22'
@@ -344,14 +357,6 @@
   title: 'MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?'
   link: https://huggingface.co/papers/2612.35130
   date: '2026-12-21'
-- source: Simon Willison
-  title: Quoting Artificial Analysis
-  link: https://simonwillison.net/2026/Dec/21/artificial-analysis/
-  date: '2026-12-21'
-- source: Simon Willison
-  title: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
-  link: https://simonwillison.net/2026/Dec/21/claude-5-6/
-  date: '2026-12-21'
 - source: Ahead of AI
   title: Is It Still Worth Learning to Code in the Age of AI?
   link: https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42
@@ -371,13 +376,13 @@
   comments_link: https://news.ycombinator.com/item?id=50996047
   date: '2026-12-21'
 - source: Hacker News
-  title: I hope Anthropic don’t bring an end to our luck (920 pts, 486 comments)
+  title: I hope Anthropic don’t bring an end to our luck (920 pts, 488 comments)
   link: https://simmsreeve.com/blog/lucky/
   comments_link: https://news.ycombinator.com/item?id=50991352
   date: '2026-12-21'
 - source: Product Hunt
-  title: Diffkind
-  link: https://www.producthunt.com/products/diffkind
+  title: GPT-6.2 Cyber
+  link: https://www.producthunt.com/products/openai
   date: '2026-12-21'
 - source: Hugging Face Papers
   title: 'Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent
@@ -389,12 +394,12 @@
   link: https://huggingface.co/papers/2612.34280
   date: '2026-12-20'
 - source: Hacker News
-  title: Goodbye, Anthropic (1795 pts, 924 comments)
+  title: Goodbye, Anthropic (1795 pts, 925 comments)
   link: https://verne.sh/goodbye-anthropic/
   comments_link: https://news.ycombinator.com/item?id=50983207
   date: '2026-12-20'
 - source: Hacker News
-  title: Block Anthropic traffic from your websites (1660 pts, 656 comments)
+  title: Block Anthropic traffic from your websites (1661 pts, 656 comments)
   link: https://github.com/LEXUGE/robotic
   comments_link: https://news.ycombinator.com/item?id=50976255
   date: '2026-12-20'
@@ -413,18 +418,18 @@
   link: https://latent.space/p/ainews-gpt-live-1-2/
   date: '2026-12-19'
 - source: Hacker News
-  title: Anthropic is becoming one of the greatest threats to scientific freedom (2947
-    pts, 969 comments)
+  title: Anthropic is becoming one of the greatest threats to scientific freedom (2949
+    pts, 970 comments)
   link: https://twitter.com/mark_k/status/2134189805395120497
   comments_link: https://news.ycombinator.com/item?id=50965083
   date: '2026-12-19'
 - source: Hacker News
-  title: MIT + NO CLAUDE License (MITNC-1.0) (2163 pts, 545 comments)
+  title: MIT + NO CLAUDE License (MITNC-1.0) (2163 pts, 549 comments)
   link: https://github.com/the-shop/mitnc
   comments_link: https://news.ycombinator.com/item?id=50966598
   date: '2026-12-19'
 - source: Hacker News
-  title: Don't pay Claude API rates (992 pts, 461 comments)
+  title: Don't pay Claude API rates (993 pts, 462 comments)
   link: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
   comments_link: https://news.ycombinator.com/item?id=50971112
   date: '2026-12-19'
@@ -445,11 +450,6 @@
   title: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic
     coding at every reasoning level'
   link: https://huggingface.co/blog/qwen4-harness-adapters
-  date: '2026-12-18'
-- source: Hugging Face Papers
-  title: 'BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit
-    Neural Representation'
-  link: https://huggingface.co/papers/2612.31909
   date: '2026-12-18'
 - source: Latent Space
   title: '[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million
@@ -614,6 +614,10 @@
   title: '[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use'
   link: https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/
   date: '2026-12-15'
+- source: Product Hunt
+  title: Figma for ChatGPT
+  link: https://www.producthunt.com/products/figma
+  date: '2026-12-15'
 - source: NVIDIA Developer
   title: NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera
     Rubin
@@ -638,12 +642,8 @@
   comments_link: https://lobste.rs/s/bbxemn/horb_mivvel
   date: '2026-12-14'
 - source: Product Hunt
-  title: Pushary
+  title: Pushary for Partners
   link: https://www.producthunt.com/products/pushary
-  date: '2026-12-14'
-- source: Product Hunt
-  title: Fixa 2.0
-  link: https://www.producthunt.com/products/fixa-dev
   date: '2026-12-14'
 - source: Ahead of AI
   title: How US and Chinese LLMs Build on Each Other
@@ -666,11 +666,6 @@
   title: 'We Need Better Ways to Use AI to Learn: Chatbots were trained to get things
     done, not to help us gain and retain knowledge'
   link: https://charonhub.deeplearning.ai/we-need-better-ways-to-use-ai-to-learn/
-  date: '2026-12-11'
-- source: Lobsters
-  title: A Statement from Cryptography Researchers (49 pts, 4 comments)
-  link: https://cryptography-letter.ai/
-  comments_link: https://lobste.rs/s/qtl2h5/statement_from_cryptography
   date: '2026-12-11'
 - source: Anthropic
   title: Updating the alignment and AI R&D risk assessments from our August Risk Report
@@ -821,6 +816,10 @@
   title: 'Le Chonk: Built for Coders, Trusted by Defenders.'
   link: https://mistral.ai/news/mistral-large-4-oss/
   date: '2026-10-29'
+- source: Product Hunt
+  title: ThinkRail
+  link: https://www.producthunt.com/products/thinkrail
+  date: '2026-10-26'
 - source: Ahead of AI
   title: 'Building Reasoning Models from the Ground Up: A Full Video Course'
   link: https://magazine.sebastianraschka.com/p/building-reasoning-models
